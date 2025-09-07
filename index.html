@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SplitEasy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="./images/logo.PNG" alt="Logo">
+</head>
+
+<body class="background">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-xxl">
+            <a class="navbar-brand me-auto d-flex align-items-center" href="#">
+                <img src="./images/logo.png" alt="Logo" width="60" height="60" class="d-inline-block">
+                <span class="ms-2">
+                    <span class="text-split">Split</span><span class="text-easy">Easy</span>
+                </span>
+            </a>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="#">
+                        <img src="./images/foodheaven" alt="Logo" width="30" height="24"
+                            class="d-inline-block align-text-top">
+                        <span class="text-food">Split</span><span class="text-heaven">Easy</span>
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" aria-current="page" href="#">
+                                <i class="bi bi-house-door-fill"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#about">
+                                <i class="bi bi-info-circle-fill"></i> About
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#services">
+                                <i class="bi bi-gear-fill"></i> Services
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#howdoesitwork">
+                                <i class="bi bi-question-circle-fill"></i> How does it work?
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#prices">
+                                <i class="bi bi-currency-dollar"></i> Prices
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#reviews">
+                                <i class="bi bi-chat-left-quote-fill"></i> Reviews
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#contactus">
+                                <i class="bi bi-envelope-fill"></i> Contact us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <a href="login.html" class="login-button">Login</a>
+            <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container d-flex align-items-center justify-content-center fs-1
+        text-white flex-column">
+            <h3 class="text-center">At SplitEasy, we know how important it is to maintain a balanced financial life.
+                Our system allows you to divide and manage expenses equitably among household members, without
+                complications or arguments.
+                Divide expenses proportionally, based on each person's income, and maintain efficient and fair control
+                for everyone.</h3>
+            <p>Make financial management easy and fair for everyone at home!</p>
+            <a href="register.html" class="signin-button">Register</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container mt-5" id="about">
+        <div class="row text-center">
+            <h1 class="center">About</h1>
+            <div class="col-md-6">
+                <h2>Mission</h2>
+                <p>Our mission is to facilitate household financial management through a digital tool that
+                    distributes shared expenses proportionally to each member's income, promoting
+                    equity, transparency, and harmony in living together.</p>
+
+                <h2>Vision</h2>
+                <p>
+                    Our vision is to become the leading shared financial management platform for households in Latin
+                    America,
+                    recognized for empowering people to make fair, responsible, and collaborative financial decisions.
+                </p>
+                <h2>Why was SplitEasy created?</h2>
+                <p>SplitEasy was born out of the need of many families and cohabitation groups who face difficulties in
+                    sharing expenses fairly.
+                    The platform addresses a common problem: the lack of financial clarity and equity in households,
+                    especially when incomes are unequal.
+                    With SplitEasy, we seek to eliminate unnecessary tension and promote a more harmonious and fair
+                    environment for all.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <h2>Who are we?</h2>
+                <p>SplitEasy is a project developed by <strong>ChabeCode</strong>, a team of students from the Peruvian
+                    University of Applied Sciences (UPC)
+                    committed to offering digital solutions that promote equity and well-being in everyday life. Our
+                    approach combines technology with social
+                    empathy to solve real problems affecting thousands of households.</p>
+
+                <p>With SplitEasy, we want to transform the way people manage shared expenses,
+                    offering a simple, intuitive, and fair platform that adapts to the needs of each household.
+                    We know that financial management can be stressful, especially when incomes vary,
+                    and that's why we designed a tool that distributes expenses proportionally and
+                    transparently.</p>
+
+                <p>At <strong>ChabeCode</strong>,we believe that a good life starts with good financial organization.
+                    And SplitEasy is here to help.</p>
+            </div>
+        </div>
+        <!-- Sección de videos -->
+        <div class="container mb-5">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="video-wrapper">
+                        <video controls class="video-fluid">
+                            <source src="videos/video_about_team.mp4" type="video/mp4" />
+                            Tu navegador no soporta el video MP4.
+                        </video>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="video-wrapper">
+                        <video controls class="video-fluid">
+                            <source src="videos/video_about_product.mkv" type="video/webm" />
+                            Tu navegador no soporta el video MKV.
+                        </video>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Services Section-->
+    <section class="container mt-5" id="services">
+        <h1 class="text-center mb-4">Servicios</h1>
+        <div class="row row-cols-1 row-cols-md-4 g-4 mb-5">
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-calculator display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Proportional Calculus</h2>
+                        <p class="card-text">
+                            Automatically divide expenses based on each household member's income, promoting equity.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-pie-chart-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Expense Tracking</h2>
+                        <p class="card-text">
+                            Easily see how much you've contributed and how your household spends money.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-people-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Transparency and Collaboration</h2>
+                        <p class="card-text">
+                            Promotes communication and fair agreements between household members.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-pc-display-horizontal display-4 mb-3"></i>
+                        <h2 class="card-title">Multi-device access</h2>
+                        <p class="card-text">Manage your finances from your phone, tablet, or computer without losing
+                            functionality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Howdoesitwork Section -->
+    <section class="container mt-5" id="howdoesitwork">
+        <h1 class="text-center mb-4">How does it work?</h1>
+
+        <!-- Para Representantes -->
+        <h2 class="text-start mb-3">
+            If you are a representative of the household</h2>
+        <div class="row row-cols-1 row-cols-md-4 g-4 mb-5">
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-person-plus-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Sign up</h2>
+                        <p class="card-text">
+                            Create your account in minutes and access it from any device.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-house-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Create your home</h2>
+                        <p class="card-text">
+                            Add members and define your family or shared group.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-cash-coin display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Assign contributions</h2>
+                        <p class="card-text">Define how much each person contributes according to their monthly income.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-bar-chart-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Control your finances</h2>
+                        <p class="card-text">View expenses, balances, and alerts easily.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Para Miembros del hogar -->
+        <h2 class="text-start mb-3">
+            If you are a member of the household</h2>
+        <div class="row row-cols-1 row-cols-md-4 g-4 mb-5">
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-person-plus-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Sign up</h2>
+                        <p class="card-text">
+                            Create your account with your email or favorite social network.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-key-fill display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Join a household</h2>
+                        <p class="card-text">
+                            Enter the household ID provided by your representative.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-wallet-fill display-4 mb-3"></i>
+                        <h2 class="card-title">Declare your income</h2>
+                        <p class="card-text">Declare your monthly income to automatically calculate your contribution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-dark h-100 text-center">
+                    <div class="card-body">
+                        <i class="bi bi-wallet2 display-4 mb-3"></i>
+                        <h2 class="card-title">
+                            Monitor your contributions</h2>
+                        <p class="card-text">Check your contributions and stay on top of your financial
+                            responsibilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices Section -->
+    <section class="container my-5" id="prices">
+        <h1 class="text-center mb-4">Prices</h1>
+        <div class="row justify-content-center g-4">
+            <!-- Plan Free -->
+            <div class="col-md-5 d-flex">
+                <div class="card text-center precio-card w-100 bg-black text-white border-white">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="card-title">Free</h2>
+                            <h3 class="card-subtitle text-white">S/ 0.00 / monthly</h3>
+                            <ul class="list-unstyled mt-5 mb-4">
+                                <li>✓
+                                    1 home</li>
+                                <li>✓
+                                    Up to 3 members</li>
+                                <li>✓
+                                    Basic expense record</li>
+                                <li style="opacity: 0">
+                            </ul>
+                        </div>
+                        <a href="login.html" class="btn btn-outline-light rounded-pill mt-5">Get started for free</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan Premium -->
+            <div class="col-md-5 d-flex">
+                <div class="card text-center precio-card w-100 bg-black text-white border-white">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="card-title">Premium</h2>
+                            <h3 class="card-subtitle mb-2 text-light">S/ 9.90 / monthly</h3>
+                            <ul class="list-unstyled mt-5 mb-4">
+                                <li>✓ Unlimited homes</li>
+                                <li>✓
+                                    Unlimited members</li>
+                                <li>✓
+                                    Graphic display</li>
+                                <li>✓
+                                    Smart notifications</li>
+                            </ul>
+                        </div>
+                        <a href="login.html" class="btn btn-outline-light rounded-pill mt-auto">
+                            Choose Premium</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="container my-5" id="reviews">
+        <h1 class="text-center mb-5">
+            Reviews</h1>
+        <div class="row g-4 justify-content-center">
+            <!-- Reseña 1 -->
+            <div class="col-lg-4 col-md-6 d-flex">
+                <div class="card p-4 bg-black text-white border-white w-100 rounded-4 shadow-lg">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="./images/random1.png" alt="María López" class="rounded-circle me-4" width="80"
+                            height="80">
+                        <div>
+                            <h2 class="mb-1 fs-4">María López</h2>
+                            <small class="text-secondary fs-6">
+                                Graphic Designer</small><br>
+                            <span class="text-warning fs-5">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="fs-5">"SplitEasy has helped me so much when splitting expenses with my roommates.
+                        Everything is clear and no one argues anymore!"</p>
+                </div>
+            </div>
+            <!-- Reseña 2 -->
+            <div class="col-lg-4 col-md-6 d-flex">
+                <div class="card p-4 bg-black text-white border-white w-100 rounded-4 shadow-lg">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="./images/random2.png" alt="Carlos Fernández" class="rounded-circle me-4" width="80"
+                            height="80">
+                        <div>
+                            <h2 class="mb-1 fs-4">Carlos Fernández</h2>
+                            <small class="text-secondary fs-6">
+                                Engineering Student</small><br>
+                            <span class="text-warning fs-5">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="fs-5">
+                        "The app makes sharing expenses in my department super easy. Highly recommended."</p>
+                </div>
+            </div>
+            <!-- Reseña 3 -->
+            <div class="col-lg-4 col-md-6 d-flex">
+                <div class="card p-4 bg-black text-white border-white w-100 rounded-4 shadow-lg">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="./images/random3.png" alt="José Ramírez" class="rounded-circle me-4" width="80"
+                            height="80">
+                        <div>
+                            <h2 class="mb-1 fs-4">José Ramírez</h2>
+                            <small class="text-secondary fs-6">
+                                Family Guy</small><br>
+                            <span class="text-warning fs-5">★★★★☆</span>
+                        </div>
+                    </div>
+                    <p class="fs-5">"Thanks to SplitEasy, I can see how much each member of my family contributes. It's
+                        fair
+                        and easy to use!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact us Section-->
+    <section class="container my-5" id="contactus">
+        <h1 class="text-center mb-4">Contact us</h1>
+        <div class="row">
+            <!-- Mapa -->
+            <div class="col-md-6 mb-4 mb-md-0">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.118283054894!2d-76.96548598909544!3d-12.104054188087764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c70ab77498c1%3A0xcce9f50642e7c684!2sUniversidad%20Peruana%20de%20Ciencias%20Aplicadas!5e0!3m2!1ses-419!2spe!4v1744761111521!5m2!1ses-419!2spe"
+                    width="100%" height="350" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <!-- Formulario -->
+            <div class="col-md-6">
+                <form id="formContacto">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="nombre" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Mail</label>
+                        <input type="email" class="form-control" id="correo" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="numero" class="form-label">Number</label>
+                        <input type="tel" class="form-control" id="numero" required>
+                    </div>
+                    <button type="submit" class="btn btn-outline-light rounded-pill w-100">Contact us</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-5 pb-0 mt-5">
+        <div class="container">
+            <!-- Línea blanca que separa el footer -->
+            <hr class="border-top border-white opacity-100">
+
+            <div class="row text-center text-md-start">
+                <!-- Social Medias -->
+                <div class="col-md-4 mb-4">
+                    <h5>Follow us</h5>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin fs-4"></i></a>
+                        <a href="mailto:contacto@spliteasy.com" class="text-white"><i
+                                class="bi bi-envelope-fill fs-4"></i></a>
+                    </div>
+                </div>
+
+                <!-- Legal information -->
+                <div class="col-md-4 mb-4">
+                    <h5>
+                        Legal information</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="Interfaces/legal-notice.html" class="text-white text-decoration-none">Legal
+                                notice</a></li>
+                        <li><a href="Interfaces/privacy-policy.html" class="text-white text-decoration-none">Privacy
+                                Policy</a></li>
+                        <li><a href="Interfaces/cookies-policy.html" class="text-white text-decoration-none">Cookies
+                                policy</a></li>
+                        <li><a href="Interfaces/faq.html" class="text-white text-decoration-none">Frequently asked
+                                questions</a></li>
+
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-md-4 mb-4">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="mailto:soporte@spliteasy.com" class="text-white text-decoration-none">
+                                Contact support</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">
+                                Help Center</a></li>
+                        <li><a href="Interfaces/faq.html" class="text-white text-decoration-none">Frequently asked
+                                questions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-secundary text-center py-3 mt-4">
+            <p class="mb-0 text-white">&copy; 2025 <strong>SplitEasy</strong>.
+                All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Boostrap JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="js/javascript.js"></script>
+</body>
+
+</html>
